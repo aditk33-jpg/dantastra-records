@@ -1,0 +1,240 @@
+.workspace{
+    padding:30px;
+    background:#f7f3ed;
+    min-height:100vh;
+}
+
+/* ================= HEADER ================= */
+
+.patient-header{
+    background:#ffffff;
+    border-radius:24px;
+    padding:28px 32px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:24px;
+    box-shadow:0 8px 24px rgba(0,0,0,.06);
+}
+
+.patient-left{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.patient-avatar{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    object-fit:cover;
+    background:#e9dfd0;
+}
+
+.patient-left h1{
+    margin:0;
+    font-size:32px;
+    color:#222;
+}
+
+.patient-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    margin-top:10px;
+    color:#666;
+    font-size:15px;
+}
+
+.patient-buttons{
+    display:flex;
+    gap:14px;
+}
+
+.patient-buttons button{
+    background:#c7a562;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:12px 24px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.25s;
+}
+
+.patient-buttons button:hover{
+    background:#af8f4f;
+}
+
+/* ================= TABS ================= */
+
+.tabs{
+    display:flex;
+    gap:12px;
+    background:white;
+    padding:14px;
+    border-radius:18px;
+    margin-bottom:28px;
+    box-shadow:0 8px 24px rgba(0,0,0,.05);
+    overflow-x:auto;
+}
+
+.tabs button{
+    background:transparent;
+    border:none;
+    padding:12px 22px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    white-space:nowrap;
+}
+
+.tabs .active{
+    background:#c7a562;
+    color:white;
+}
+
+/* ================= GRID ================= */
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:24px;
+}
+
+.card{
+    background:white;
+    border-radius:22px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.card h2{
+    margin-top:0;
+    color:#333;
+}
+
+/* ================= ALERTS ================= */
+
+.alert{
+    padding:14px;
+    border-radius:10px;
+    margin-top:14px;
+    font-weight:600;
+}
+
+.warning{
+    background:#fff3cd;
+}
+
+.danger{
+    background:#ffdcdc;
+}
+
+.info{
+    background:#dff5ff;
+}
+
+/* ================= TIMELINE ================= */
+
+.timeline{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+.timeline li{
+    padding:14px 0;
+    border-bottom:1px solid #eee;
+}
+
+.timeline strong{
+    color:#c7a562;
+}
+
+/* ================= PROGRESS ================= */
+
+.progress{
+    width:100%;
+    height:12px;
+    background:#ececec;
+    border-radius:10px;
+    margin:18px 0;
+}
+
+.progress-fill{
+    width:60%;
+    height:100%;
+    background:#c7a562;
+    border-radius:10px;
+}
+
+/* ================= QUICK ACTIONS ================= */
+
+.quick-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+}
+
+.quick-grid button{
+    border:none;
+    background:#f4efe8;
+    border-radius:12px;
+    padding:16px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.2s;
+}
+
+.quick-grid button:hover{
+    background:#c7a562;
+    color:white;
+}
+
+/* ================= TABLE ================= */
+
+.health-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.health-table td{
+    padding:12px 0;
+    border-bottom:1px solid #eee;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+.dashboard-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.patient-header{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.patient-left{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.patient-buttons{
+width:100%;
+flex-wrap:wrap;
+}
+
+.dashboard-grid{
+grid-template-columns:1fr;
+}
+
+}

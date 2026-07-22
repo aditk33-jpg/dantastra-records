@@ -1,0 +1,584 @@
+/*=========================================================
+                DANTASTRA NEW PATIENT
+=========================================================*/
+
+.new-patient-page{
+    padding:35px;
+    background:#f8f6f2;
+    min-height:100vh;
+}
+
+.wizard-container{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+}
+
+/*=========================================================
+                    LEFT SIDEBAR
+=========================================================*/
+
+.wizard-sidebar{
+
+    width:270px;
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    position:sticky;
+    top:20px;
+
+}
+
+.wizard-sidebar h2{
+
+    margin:0 0 30px;
+    color:#bf9447;
+    font-size:28px;
+
+}
+
+.wizard-item{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    margin-bottom:12px;
+    border-radius:14px;
+    cursor:pointer;
+    transition:.25s;
+    font-weight:600;
+
+}
+
+.wizard-item:hover{
+
+    background:#f7f3ea;
+
+}
+
+.wizard-item.active{
+
+    background:#c79b3b;
+    color:white;
+
+}
+
+.wizard-item.completed{
+
+    background:#edf7ef;
+    color:#2e7d32;
+
+}
+
+.number{
+
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    color:#333;
+
+}
+
+/*=========================================================
+                    RIGHT SIDE
+=========================================================*/
+
+.wizard-content{
+
+    flex:1;
+
+}
+
+.wizard-content h1{
+
+    margin-bottom:30px;
+    font-size:40px;
+
+}
+
+/*=========================================================
+                  STEP 1 BASIC DETAILS
+=========================================================*/
+
+.basic-grid{
+
+    display:grid;
+    grid-template-columns:250px 1fr;
+    gap:30px;
+
+}
+
+.photo-card{
+
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.photo-circle{
+
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:#ece3d4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    color:#777;
+    font-weight:600;
+
+}
+
+.upload-btn{
+
+    width:100%;
+    margin-top:20px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#c79b3b;
+    color:white;
+    cursor:pointer;
+
+}
+
+.details-card{
+
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.form-grid{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+
+}
+
+.form-grid input,
+.form-grid select{
+
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+
+}
+
+.details-card textarea{
+
+    width:100%;
+    margin-top:20px;
+    min-height:110px;
+    padding:15px;
+    border-radius:12px;
+    border:1px solid #ddd;
+    resize:vertical;
+
+}
+/*=========================================================
+            STEP 2 - MEDICAL HISTORY
+=========================================================*/
+
+.medical-grid{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+    margin-top:20px;
+
+}
+
+.medical-row{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 0;
+    border-bottom:1px solid #ececec;
+
+}
+
+.medical-row label{
+
+    font-weight:500;
+
+}
+
+.radio-group{
+
+    display:flex;
+    gap:22px;
+
+}
+
+.radio-group label{
+
+    display:flex;
+    align-items:center;
+    gap:6px;
+    cursor:pointer;
+    font-weight:500;
+
+}
+
+.radio-group input{
+
+    transform:scale(1.15);
+
+}
+
+/*=========================================================
+            STEP 3 - DENTAL HISTORY
+=========================================================*/
+
+.details-card h2{
+
+    margin-bottom:25px;
+
+}
+
+.details-card label{
+
+    display:block;
+    margin-top:22px;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#444;
+
+}
+
+.details-card textarea{
+
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    font-size:15px;
+
+}
+
+/*=========================================================
+        STEP 4 - CLINICAL EXAMINATION
+=========================================================*/
+
+.exam-section{
+
+    margin-bottom:30px;
+
+}
+
+.exam-section h3{
+
+    margin-bottom:12px;
+    color:#bf9447;
+
+}
+
+.exam-section textarea{
+
+    width:100%;
+    min-height:110px;
+
+}
+
+/*=========================================================
+              STEP 5 - IMAGES
+=========================================================*/
+
+.image-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+
+}
+
+.upload-box{
+
+    background:#fafafa;
+    border:2px dashed #d8d8d8;
+    border-radius:18px;
+    padding:45px 20px;
+    text-align:center;
+    transition:.25s;
+
+}
+
+.upload-box:hover{
+
+    border-color:#c79b3b;
+    background:#fffdf8;
+
+}
+
+.upload-box h3{
+
+    margin-bottom:20px;
+    color:#444;
+
+}
+
+.upload-box button{
+
+    background:#c79b3b;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+
+}
+
+.upload-box button:hover{
+
+    background:#b8882c;
+
+}
+/*=========================================================
+                STEP 6 - CONSENT
+=========================================================*/
+
+.checkbox-row{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:18px 0;
+    font-size:15px;
+    font-weight:500;
+    color:#444;
+
+}
+
+.checkbox-row input{
+
+    width:18px;
+    height:18px;
+    accent-color:#c79b3b;
+
+}
+
+/*=========================================================
+                STEP 7 - REVIEW
+=========================================================*/
+
+.review-card{
+
+    background:#fafafa;
+    border:1px solid #ececec;
+    border-radius:16px;
+    padding:25px;
+    margin-top:20px;
+
+}
+
+.review-card h3{
+
+    margin-bottom:18px;
+    color:#c79b3b;
+
+}
+
+.review-card p{
+
+    margin:10px 0;
+    line-height:1.6;
+    color:#555;
+
+}
+
+/*=========================================================
+                FOOTER BUTTONS
+=========================================================*/
+
+.wizard-footer{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:35px;
+    padding-top:25px;
+    border-top:1px solid #ececec;
+
+}
+
+.primary-btn{
+
+    background:#c79b3b;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    padding:14px 30px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+
+}
+
+.primary-btn:hover{
+
+    background:#b8882c;
+
+}
+
+.secondary-btn{
+
+    background:#efefef;
+    color:#333;
+    border:none;
+    border-radius:12px;
+    padding:14px 30px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+
+}
+
+.secondary-btn:hover{
+
+    background:#dddddd;
+
+}
+
+.primary-btn:disabled,
+.secondary-btn:disabled{
+
+    opacity:.5;
+    cursor:not-allowed;
+
+}
+
+.save-btn{
+
+    background:#2e7d32;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    padding:15px 35px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+    margin-top:30px;
+
+}
+
+.save-btn:hover{
+
+    background:#256428;
+
+}
+
+/*=========================================================
+                INPUT FOCUS
+=========================================================*/
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    outline:none;
+    border-color:#c79b3b;
+    box-shadow:0 0 0 3px rgba(199,155,59,.15);
+
+}
+
+/*=========================================================
+                RESPONSIVE
+=========================================================*/
+
+@media(max-width:1100px){
+
+    .wizard-container{
+
+        flex-direction:column;
+
+    }
+
+    .wizard-sidebar{
+
+        width:100%;
+        position:relative;
+        top:0;
+
+    }
+
+    .basic-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .medical-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .image-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .new-patient-page{
+
+        padding:15px;
+
+    }
+
+    .wizard-sidebar{
+
+        padding:20px;
+
+    }
+
+    .details-card{
+
+        padding:20px;
+
+    }
+
+    .wizard-footer{
+
+        flex-direction:column;
+        gap:15px;
+
+    }
+
+    .wizard-footer button{
+
+        width:100%;
+
+    }
+
+}
