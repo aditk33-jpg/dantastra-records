@@ -1,0 +1,138 @@
+
+.basic-details-page{
+    display:grid;
+    grid-template-columns:260px 1fr;
+    gap:30px;
+}
+
+.photo-section{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+.photo-circle{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:#ece3d4;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    color:#777;
+    font-weight:600;
+}
+
+.upload-btn{
+    width:100%;
+    margin-top:20px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#c79b3b;
+    color:#fff;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.upload-btn:hover{
+    background:#b8882c;
+}
+
+.details-section{
+    background:#fff;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.details-section h2{
+    margin-bottom:25px;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+.form-grid input,
+.form-grid select{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+}
+
+.details-section textarea{
+    width:100%;
+    margin-top:20px;
+    min-height:110px;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    resize:vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:#c79b3b;
+    box-shadow:0 0 0 3px rgba(199,155,59,.15);
+}
+
+.wizard-sidebar{
+    width:270px;
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.wizard-sidebar h2{
+    margin-bottom:25px;
+    color:#bf9447;
+}
+
+.wizard-item{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:14px;
+    margin-bottom:10px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.25s;
+    font-weight:600;
+}
+
+.wizard-item:hover{
+    background:#f8f3e8;
+}
+
+.wizard-item.active{
+    background:#c79b3b;
+    color:#fff;
+}
+
+.wizard-item.completed{
+    background:#edf7ef;
+    color:#2e7d32;
+}
+
+.number{
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+    color:#333;
+}
